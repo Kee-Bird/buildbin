@@ -1132,7 +1132,7 @@
         }
       ],
       "description": "Know when to open a window based on CO2 ppm.",
-      "reference": "learn.adafruit.com",
+      "reference": "newbiely.com",
       "reference_url": "https://newbiely.com/tutorials/raspberry-pico/raspberry-pi-pico-scd40-co2-sensor",
       "thumb": "assets/thumbs/19.webp",
       "thumb_credit": "https://commons.wikimedia.org/wiki/File:Carbon_Dioxide_Sensor_SCD4x.jpg",
@@ -8123,6 +8123,104 @@
       "reference": "Last Minute Engineers",
       "reference_url": "https://lastminuteengineers.com/tm1637-arduino-tutorial/",
       "thumb": "assets/thumbs/146.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit banana keyboard (fruit piano)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "audio"
+      ],
+      "description": "Turn fruit into a musical keyboard with a micro:bit and crocodile clips. Clip one lead from GND to an orange you hold, clip a banana (or other fruit) to pin 1 and code a MakeCode 'on pin pressed' block to play a note when you tap it. The micro:bit V2 plays sound through its built-in speaker, or you can clip pin 0 and GND to a pair of headphones. Add more fruit on pins 0 and 2 for a three-note piano and learn how your body completes the circuit. Ages 8+, no soldering. Adult supervision recommended for young kids; keep headphone volume low and loose batteries away from little ones.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "30 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "Crocodile clip test leads (alligator clips)",
+          "url": "https://www.amazon.com/s?k=alligator+clip+test+leads&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        },
+        {
+          "name": "Wired headphones (optional, for V1 boards)",
+          "url": "https://www.amazon.com/s?k=wired+headphones+3.5mm&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        "Bananas, oranges or other fruit"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/banana-keyboard",
+      "thumb": "assets/thumbs/147.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino DC motor control with an L298N driver",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "robotics"
+      ],
+      "description": "Drive two DC motors from an Arduino Uno using an L298N dual H-bridge motor driver module. Wire IN1-IN4 to digital pins for direction and the ENA/ENB pins to PWM pins for speed, power the motors from a separate battery pack, and share ground with the Arduino. Then write sketches that ramp motor speed up and down and switch direction, the building block for a two-wheel robot car. The L298N drops about 2 volts, so pick a motor supply to match your motors, and disconnect the battery pack before rewiring. Safety: if you swap in a LiPo or Li-ion pack, charge it with a proper balance charger and never leave it charging unattended.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-35",
+      "time": "1 hr",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "L298N dual H-bridge motor driver module",
+          "url": "https://www.amazon.com/s?k=L298N+motor+driver+module&tag=buildbin-20"
+        },
+        {
+          "name": "TT gear DC motors (pair)",
+          "url": "https://www.amazon.com/s?k=TT+gear+motor+DC+3-6V&tag=buildbin-20"
+        },
+        {
+          "name": "6x AA battery holder with leads",
+          "url": "https://www.amazon.com/s?k=6+AA+battery+holder+with+leads&tag=buildbin-20"
+        },
+        {
+          "name": "AA batteries",
+          "url": "https://www.amazon.com/s?k=AA+batteries&tag=buildbin-20"
+        },
+        {
+          "name": "Male-to-male jumper wires",
+          "url": "https://www.amazon.com/s?k=Male-to-male+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "Small screwdriver set",
+          "url": "https://www.amazon.com/s?k=precision+screwdriver+set&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/",
+      "thumb": "assets/thumbs/148.webp",
       "thumb_author": "BuildBin",
       "thumb_credit": "",
       "thumb_illustrated": true,
