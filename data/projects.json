@@ -8226,6 +8226,100 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit soil moisture sensor for a houseplant",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "sensors-weather"
+      ],
+      "description": "Find out when your plant needs water with a micro:bit, two long nails and two crocodile clips. Push the nails into the soil a few centimeters apart, clip one to pin 0 and the other to 3V, and code MakeCode to read pin 0 as an analog value: wet soil conducts better and gives a higher number. Show the reading as a bar graph on the LED screen, then add a 'thirsty' icon when it drops below a level you pick. Ages 8+, no soldering. Adult supervision recommended: nails are sharp, so an adult should push them in, and keep the micro:bit and battery pack dry and out of the water. Keep loose batteries away from little ones.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "45 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "Crocodile clip test leads (alligator clips)",
+          "url": "https://www.amazon.com/s?k=alligator+clip+test+leads&tag=buildbin-20"
+        },
+        {
+          "name": "Galvanized steel nails, 3-inch (pair)",
+          "url": "https://www.amazon.com/s?k=galvanized+nails+3+inch&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        "A potted plant and a cup of water"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/soil-moisture",
+      "thumb": "assets/thumbs/149.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino rotary encoder (KY-040) knob input",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "robotics"
+      ],
+      "description": "Add a clicky volume-style knob to your Arduino projects with a KY-040 rotary encoder module. Wire CLK and DT to pins 2 and 3, SW to pin 4 and power from 5V, then read the two out-of-phase quadrature signals to tell which way the knob turns and count steps up or down in the Serial Monitor. Use interrupts so no clicks are missed, read the built-in push button, and finish by turning the knob to sweep a hobby servo to an exact angle. A great menu and settings input for clocks, robots and controllers.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "15-30",
+      "time": "1 hr",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "KY-040 rotary encoder module",
+          "url": "https://www.amazon.com/s?k=KY-040+rotary+encoder+module&tag=buildbin-20"
+        },
+        {
+          "name": "SG90 micro servo (optional)",
+          "url": "https://www.amazon.com/s?k=SG90+micro+servo&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Male-to-female jumper wires",
+          "url": "https://www.amazon.com/s?k=male+to+female+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/rotary-encoder-arduino-tutorial/",
+      "thumb": "assets/thumbs/150.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
