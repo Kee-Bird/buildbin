@@ -8320,6 +8320,96 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Crashy Bird game (Flappy Bird-style)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "gaming"
+      ],
+      "description": "Code your own side-scrolling arcade game on the micro:bit's 5x5 LED screen. In MakeCode you create a blinking bird sprite, move it up and down with buttons A and B, and send walls with one random gap scrolling toward it from the right. Along the way kids learn game sprites, arrays and loops, then add a score and make the walls speed up as you go. Ages 8+, no soldering or wiring. Adult supervision recommended for younger kids; keep loose AAA batteries away from little ones and put the battery pack in the right way round. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "45 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        }
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/crashy-bird",
+      "thumb": "assets/thumbs/151.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino analog joystick module (2-axis thumbstick) control",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "robotics",
+        "gaming"
+      ],
+      "description": "Add a game-controller style thumbstick to your Arduino projects. The 2-axis joystick module is two potentiometers on a spring-centered gimbal plus a push button: wire VRx to A0, VRy to A1, SW to pin 8 and power from 5V, then read X and Y as 0-1023 values in the Serial Monitor (about 512 at rest) and the button with the internal pull-up. Map the readings to directions, sweep two servos for a pan-tilt mount, or send them to a Processing sketch that moves a dot around your screen. Great for robot, camera and game controls. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "15-30",
+      "time": "1 hr",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "2-axis analog joystick module",
+          "url": "https://www.amazon.com/s?k=analog+joystick+module+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "SG90 micro servos (2, optional)",
+          "url": "https://www.amazon.com/s?k=SG90+micro+servo&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Male-to-female jumper wires",
+          "url": "https://www.amazon.com/s?k=male+to+female+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/joystick-interfacing-arduino-processing/",
+      "thumb": "assets/thumbs/152.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
