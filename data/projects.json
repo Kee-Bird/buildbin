@@ -8410,6 +8410,110 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Tug-of-LED two-player button game",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "gaming"
+      ],
+      "description": "Turn the micro:bit into a tug of war for two players. In MakeCode a variable called rope starts in the middle of the 5x5 LED screen; player A mashes button A to pull the lit LED left and player B mashes button B to pull it right, with each press nudging it a tenth of a step. When the light is pulled off one edge, the screen scrolls who won. Kids learn variables, rounding and if-then checks, then can add a countdown, sounds on the V2 speaker or a best-of-three score. Ages 7+, no soldering or wiring. Adult supervision recommended for younger kids; keep loose AAA batteries away from little ones and put the battery pack in the right way round. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "30 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        }
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/tug-of-led",
+      "thumb": "assets/thumbs/153.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino digital scale with a load cell and HX711 amplifier",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "3d-printing"
+      ],
+      "description": "Build a kitchen-style digital scale. A bar load cell bends very slightly under weight and the HX711 24-bit amplifier turns that tiny signal into a reading the Arduino can use: wire the load cell's four wires to E+, E-, A- and A+ on the HX711, then DT to pin 2, SCK to pin 3 and power from 5V. Install the HX711 library, run a calibration sketch with a known weight to find your calibration factor, then show grams in the Serial Monitor or on an I2C OLED or LCD and add a tare button. Handy for weighing filament spools, parcels or coffee. Many HX711 boards ship with loose header pins, so expect a little soldering (adult supervision for younger makers; mind the hot iron and work in a ventilated space). Costs are approximate.",
+      "difficulty": "Intermediate",
+      "est_cost_usd": "20-35",
+      "time": "2 hrs",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "Load cell with HX711 amplifier kit (5 kg)",
+          "url": "https://www.amazon.com/s?k=5kg+load+cell+HX711+amplifier&tag=buildbin-20"
+        },
+        {
+          "name": "0.96-inch I2C OLED display (optional)",
+          "url": "https://www.amazon.com/s?k=0.96+inch+I2C+OLED+SSD1306&tag=buildbin-20"
+        },
+        {
+          "name": "Tactile push button (tare, optional)",
+          "url": "https://www.amazon.com/s?k=tactile+push+button+switch+kit&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "M4/M5 screws and spacers for mounting the load cell",
+          "url": "https://www.amazon.com/s?k=M4+M5+screw+assortment&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Soldering iron kit",
+          "url": "https://www.amazon.com/s?k=soldering+iron+kit+electronics&tag=buildbin-20"
+        },
+        "A known reference weight (e.g. a sealed bag of sugar or coins)",
+        "Two small boards or printed plates for the scale base and platform"
+      ],
+      "reference": "Random Nerd Tutorials",
+      "reference_url": "https://randomnerdtutorials.com/arduino-load-cell-hx711/",
+      "thumb": "assets/thumbs/154.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
