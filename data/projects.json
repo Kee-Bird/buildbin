@@ -8604,6 +8604,102 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit magic button trick (hidden magnet)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "description": "Amaze friends with a magic trick that seems to swap the micro:bit's A and B buttons. Normally pressing A shows the letter A and B shows B. The secret is the built-in magnetometer: a forever loop reads the magnetic force strength, and when its absolute value goes above about 100 (a small magnet hidden in your hand), the code switches the buttons over so A shows B and B shows A. Kids learn sensors, absolute values, true/false variables and if/else logic, then practice the showmanship of moving sticky labels between the buttons. Ages 7+, no soldering or wiring. Adult supervision recommended for younger kids; small magnets are a serious hazard if swallowed, so use a large fridge magnet with little ones and keep loose AAA batteries away from them. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "30 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        },
+        {
+          "name": "Small fridge magnet (or a magnet assortment)",
+          "url": "https://www.amazon.com/s?k=fridge+magnets&tag=buildbin-20"
+        },
+        {
+          "name": "Sticky labels or dot stickers",
+          "url": "https://www.amazon.com/s?k=small+round+dot+sticker+labels&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        }
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/magic-button-trick",
+      "thumb": "assets/thumbs/157.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino NEO-6M GPS module (latitude, longitude and time)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather"
+      ],
+      "description": "Find out exactly where you are with a NEO-6M GPS module and its little ceramic patch antenna. The module talks serial at 9600 baud, so wire VCC to 5V, GND to GND, the module's TX to pin 4 and RX to pin 3, and read it with SoftwareSerial. First print the raw NMEA sentences in the Serial Monitor, then install the TinyGPS++ library to pull out latitude, longitude, altitude, speed, satellite count and UTC date and time. Take it near a window or outside for the first fix, which can take a few minutes. From there, show your position on an OLED, log a hike to an SD card or build a GPS clock. Many modules arrive with header pins unsoldered, so you may need a soldering iron (adult help for younger makers; the tip is very hot). Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "1-2 hr",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "NEO-6M GPS module with antenna",
+          "url": "https://www.amazon.com/s?k=NEO-6M+GPS+module+antenna&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Soldering iron kit (if headers are not pre-soldered)",
+          "url": "https://www.amazon.com/s?k=soldering+iron+kit+electronics&tag=buildbin-20"
+        }
+      ],
+      "reference": "Random Nerd Tutorials",
+      "reference_url": "https://randomnerdtutorials.com/guide-to-neo-6m-gps-module-with-arduino/",
+      "thumb": "assets/thumbs/158.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
