@@ -8700,6 +8700,103 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Karel the LED drawing game",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "gaming"
+      ],
+      "description": "Steer a single blinking LED called Karel around the micro:bit's 5x5 screen to draw pictures. Button A turns Karel to face a new direction, button B leaves a lit LED behind and moves forward, and a shake moves Karel without drawing. Press A and B together to hide Karel and admire the finished picture. Challenge cards ask kids to draw a spiral, a smile, a check mark, eyes and the first letter of their name, which quietly teaches planning, directions and step-by-step thinking (the basics of programming a robot). The code is pasted into the MakeCode JavaScript editor, so it is a gentle first look at text code too. Ages 7+, no soldering or wiring. Adult supervision recommended for younger kids; keep loose AAA batteries away from little ones. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "30-45 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        }
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/karel",
+      "thumb": "assets/thumbs/159.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino MQ-2 gas and smoke sensor alarm",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather"
+      ],
+      "description": "Build a simple smoke and flammable gas detector with the popular MQ-2 sensor module. The module's analog output goes to A0 (VCC to 5V, GND to GND), and the sketch reads a value that rises when smoke, LPG, propane, methane or alcohol vapor reach the sensor. Pick a threshold in code and light a red LED and sound a piezo buzzer when it is crossed, or a green LED when the air reads normal. Let the sensor warm up for a few minutes (and run it for a day or so the first time) before trusting readings, and calibrate the threshold in your own room. Safety: the MQ-2's heater runs hot, so don't touch it while powered; this is a learning project and never a replacement for a certified smoke or carbon monoxide alarm, and don't test it with open flames or gas indoors. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "15-25",
+      "time": "1 hr",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "MQ-2 gas smoke sensor module",
+          "url": "https://www.amazon.com/s?k=MQ-2+gas+smoke+sensor+module&tag=buildbin-20"
+        },
+        {
+          "name": "Active piezo buzzer",
+          "url": "https://www.amazon.com/s?k=active+piezo+buzzer+5V&tag=buildbin-20"
+        },
+        {
+          "name": "Red and green 5mm LEDs",
+          "url": "https://www.amazon.com/s?k=5mm+LED+assortment&tag=buildbin-20"
+        },
+        {
+          "name": "220 ohm resistors",
+          "url": "https://www.amazon.com/s?k=220+ohm+resistor&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Random Nerd Tutorials",
+      "reference_url": "https://randomnerdtutorials.com/guide-for-mq-2-gas-smoke-sensor-with-arduino/",
+      "thumb": "assets/thumbs/160.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
