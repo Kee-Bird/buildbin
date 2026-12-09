@@ -8797,6 +8797,103 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Telegraph (Morse code between two boards)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "description": "Turn two micro:bits into an old-school telegraph. Two crocodile-clip wires join the boards (pin 1 to pin 1 and GND to GND), and pressing button A on one board sends a signal down the wire that lights an LED pattern on the other. Kids then work out a dot and dash code (short press, long press) to tap out letters and short messages, then swap roles so both sides get to send and receive. It is a hands-on way to learn about circuits, signals and how messages travelled before phones and the internet. Code is built with MakeCode blocks, no soldering needed. Ages 8+. Adult supervision recommended for younger kids; keep loose AAA batteries away from little ones, and never connect the crocodile clips to mains power or anything other than the micro:bits. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "35-50",
+      "time": "45-60 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit (x2)",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "Crocodile clip test leads",
+          "url": "https://www.amazon.com/s?k=alligator+clip+test+leads&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        }
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/telegraph",
+      "thumb": "assets/thumbs/161.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino rain sensor (raindrop detector module)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "home-automation"
+      ],
+      "description": "Detect rain, drizzle or even melting snow with the cheap two-part rain sensor: a sensing pad of interleaved copper traces that water bridges, plus a small LM393 comparator board with analog (AO) and digital (DO) outputs. Wire the module to the Uno, turn the onboard potentiometer to set how wet the pad must be before DO goes LOW, and print 'clear' or 'raining' in the Serial Monitor. A neat trick is powering the sensor from a digital pin and switching it on only when you take a reading, which slows corrosion of the pad. From there add a buzzer, an LED or a servo to close a model window or alert you to bring the laundry in. Mount the pad tilted so water drains, and keep the comparator board and Arduino somewhere dry. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "15-25",
+      "time": "45 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "Rain sensor module (raindrop detector)",
+          "url": "https://www.amazon.com/s?k=rain+sensor+module+raindrop+detection+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Active piezo buzzer",
+          "url": "https://www.amazon.com/s?k=active+piezo+buzzer+5V&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Small screwdriver set",
+          "url": "https://www.amazon.com/s?k=precision+screwdriver+set&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/rain-sensor-arduino-tutorial/",
+      "thumb": "assets/thumbs/162.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
