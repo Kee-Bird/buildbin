@@ -8894,6 +8894,122 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit timing gates (toy car speed trap)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "description": "Build a speed trap for toy cars from cardboard, aluminum foil and double-sided tape. Each gate is two foil strips stuck side by side with a tiny gap, clipped to GND and a pin on the micro:bit. Tape a little foil under a toy car and, as it rolls over a gate, the foil bridges the strips and the micro:bit records the time. With a second gate on another pin, the board shows how many milliseconds the car took between gates, and kids can measure the distance and work out speed (distance divided by time). It is a fun first physics experiment: try different ramps, cars or heights and compare results. Code is built with MakeCode blocks, no soldering needed. Ages 8+. Adult supervision recommended; an adult should handle any cutting of the cardboard with scissors or a craft knife, keep loose AAA batteries away from little ones, and only connect the crocodile clips to the micro:bit. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-35",
+      "time": "1 hr",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "Crocodile clip test leads",
+          "url": "https://www.amazon.com/s?k=alligator+clip+test+leads&tag=buildbin-20"
+        },
+        {
+          "name": "Aluminum foil tape",
+          "url": "https://www.amazon.com/s?k=aluminum+foil+tape&tag=buildbin-20"
+        },
+        {
+          "name": "Double-sided carpet tape",
+          "url": "https://www.amazon.com/s?k=double+sided+carpet+tape&tag=buildbin-20"
+        },
+        {
+          "name": "Die-cast toy cars",
+          "url": "https://www.amazon.com/s?k=die+cast+toy+cars&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        },
+        "Scissors",
+        "Cardboard",
+        "Ruler or tape measure"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/timing-gates",
+      "thumb": "assets/thumbs/163.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino sound sensor clap switch (microphone module)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "home-automation"
+      ],
+      "description": "Give your Arduino ears with a cheap sound sensor module: an electret microphone plus an LM393 comparator and a sensitivity potentiometer. When a sound is louder than the threshold you set with the knob, the module's OUT pin goes LOW and its status LED blinks. Wire VCC, GND and OUT to the Uno, clap or snap near the mic while turning the pot until it just triggers, then print 'Clap detected!' to the Serial Monitor. A short debounce in the sketch ignores stray noises, and the next step is toggling an LED on and off with each clap. Ideas from there: double-clap detection, a noise-level alarm for a workshop, or driving a 5V relay module for a low-voltage desk lamp or LED strip. Safety: keep to low-voltage loads unless you are experienced with mains wiring; switching a wall-powered lamp through a relay means working with dangerous AC voltage. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "15-25",
+      "time": "45 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "Sound sensor module (microphone, LM393)",
+          "url": "https://www.amazon.com/s?k=sound+sensor+module+microphone+LM393+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "5mm LEDs with resistors",
+          "url": "https://www.amazon.com/s?k=5mm+LED+assortment+with+resistors&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "5V relay module (optional, low-voltage loads)",
+          "url": "https://www.amazon.com/s?k=5V+relay+module+Arduino&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Small screwdriver set",
+          "url": "https://www.amazon.com/s?k=precision+screwdriver+set&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/sound-sensor-arduino-tutorial/",
+      "thumb": "assets/thumbs/164.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
