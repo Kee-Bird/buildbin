@@ -9010,6 +9010,97 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Hot or Cold (radio treasure hunt)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "description": "Turn the micro:bit radio into a hide-and-seek game. One or more 'beacon' micro:bits are hidden around the room or yard and keep sending a low-power radio message. The 'hunter' micro:bit listens and checks the signal strength of each message: a small diamond means you are cold (far away), a big diamond means warm, and a filled square means hot, so kids walk around following the icons until they find the beacon. Kids first test and write down the signal numbers they see at different distances, then use those numbers to set their own hot, warm and cold thresholds. With several beacons, each one sends its unique serial number so the hunter can keep score of how many different beacons it has found. Needs at least two micro:bits; code is built with MakeCode blocks, no soldering needed. Ages 8+. Adult supervision recommended; pick safe hiding spots (nothing high up, near water or outside the play area) and keep loose AAA batteries away from little ones. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "35-60",
+      "time": "45-60 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit (x2 or more)",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        },
+        "Paper and pencil for recording signal values"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/hot-or-cold",
+      "thumb": "assets/thumbs/165.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino water level sensor with LED level indicator",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "home-automation"
+      ],
+      "description": "Measure how full a cup, tank or pet bowl is with a cheap water level sensor module. The module's exposed copper traces are interleaved, and the more of them the water covers, the higher the analog voltage on its signal pin, which the Uno reads on A0. Power the sensor from a digital pin and switch it on only for each reading, which greatly slows corrosion of the traces. Print the raw readings to the Serial Monitor while dipping the sensor in water to calibrate it, then set two thresholds and light a red, yellow or green LED for low, medium and high water levels. Ideas from there: a buzzer alert when a plant tray or sump is getting full, logging levels over time, or a low-water warning for a pet bowl. Keep the Arduino, wiring and USB power well away from the water; only the sensing end of the module should get wet. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "15-25",
+      "time": "45 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "Water level sensor module",
+          "url": "https://www.amazon.com/s?k=water+level+sensor+module+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "5mm LEDs with resistors (red, yellow, green)",
+          "url": "https://www.amazon.com/s?k=5mm+LED+assortment+with+resistors&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        "Glass or plastic cup of water"
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/water-level-sensor-arduino-tutorial/",
+      "thumb": "assets/thumbs/166.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
