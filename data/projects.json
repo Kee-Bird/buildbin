@@ -9101,6 +9101,97 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Fireflies (radio-synchronized flashing)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "led-lighting"
+      ],
+      "description": "Turn a group of micro:bits into a swarm of fireflies that slowly learn to blink together, just like real fireflies do on a summer night. Each micro:bit keeps its own little clock that counts up and flashes the LED screen when it reaches 'noon', then starts over. Every time a micro:bit flashes it also sends a radio message, and whenever a firefly hears a neighbor flash it nudges its own clock a little forward. Start them all at random times and, after a minute or so, the flashes drift into sync. Kids can experiment with how big the nudge is, how many fireflies there are, and what happens when one is switched off and on again, which makes it a fun first look at how patterns emerge in nature. Works with two micro:bits, but it's best with four or more; code is built with MakeCode blocks, no soldering needed. Ages 8+. Adult supervision recommended; keep loose AAA batteries away from little ones. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "35-90",
+      "time": "45-60 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit (x2 or more, 4+ is best)",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        },
+        "A dim room to watch the flashes"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/fireflies",
+      "thumb": "assets/thumbs/167.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino capacitive touch switch (TTP223 module) toggling an LED",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "home-automation",
+        "led-lighting"
+      ],
+      "description": "Replace a clicky push button with a TTP223 capacitive touch module: a tiny board with a touch pad that senses your finger, even through a few millimeters of plastic, wood or card. The module drives its own output pin HIGH while it is touched, so the Uno just reads it as a digital input with no pull-up resistor. Read the state in a loop, detect the moment the pad goes from untouched to touched, and flip an LED on or off with each tap, like a touch lamp. The module calibrates when it powers up, so keep fingers off the pad until it starts. From there you can hide the pad behind a project box lid, add a long-press action, or drive a relay module for a low-voltage desk light. Keep this build on low-voltage DC only; don't connect it to mains wiring. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "12-20",
+      "time": "30 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "TTP223 capacitive touch sensor module",
+          "url": "https://www.amazon.com/s?k=TTP223+capacitive+touch+sensor+module&tag=buildbin-20"
+        },
+        {
+          "name": "5mm LEDs with resistors",
+          "url": "https://www.amazon.com/s?k=5mm+LED+assortment+with+resistors&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "ArduinoGetStarted",
+      "reference_url": "https://arduinogetstarted.com/tutorials/arduino-touch-sensor-led",
+      "thumb": "assets/thumbs/168.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
