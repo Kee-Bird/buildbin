@@ -87,3 +87,14 @@ ul.terms li{margin:.35rem 0}
 /* BuildBin logo lockup (transparent, no banner frame) */
 .banner.logo-lockup{box-shadow:none;border-radius:0;max-width:340px}.banner.sm.logo-lockup{max-width:260px}
 @media (max-width:600px){.banner.logo-lockup{max-width:280px}.banner.sm.logo-lockup{max-width:220px}}
+
+/* Per-project share pages (p/<N>.html) */
+.crumb{max-width:760px;margin:0 auto 1rem}
+article.project-sheet{max-width:760px;margin:0 auto}
+.project-sheet h2{margin:0 0 .5rem;font-size:clamp(1.35rem,2.5vw,1.7rem)}
+.project-sheet h3{margin:1rem 0 .35rem;font-size:1.05rem}
+.project-sheet>p.small,.project-sheet>p.aff{margin:0 0 .4rem}
+.project-sheet .thumb{aspect-ratio:16/10}
+.card p.share{margin:.35rem 0 0}
+.card p.share a{font-weight:600}
+@media (max-width:600px){.card p.share a{display:inline-flex;align-items:center;min-height:44px}}
