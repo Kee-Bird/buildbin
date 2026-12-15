@@ -9192,6 +9192,123 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit model railway crossing (light-sensor train detector, flashing LEDs and servo barrier)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "robotics"
+      ],
+      "description": "Build a working model railway crossing out of cardboard and a micro:bit. The micro:bit's LED screen doubles as a light sensor, so with a desk lamp shining across the track it can 'see' the shadow of a passing toy train (or a toy car, or your hand). Kids first measure the light level in and out of the shadow and pick a threshold, then wire two red LEDs to a cardboard signal pole with crocodile clips and code them to flash back and forth like real crossing lights. A counter keeps the lights flashing a few extra times after the train has gone, button B closes the crossing by hand, and an SG90 micro servo with a straw taped on lowers and raises the barrier. Code is built with MakeCode blocks, no soldering needed. Ages 9+. Adult supervision required: an adult should handle any hot glue and craft knife used for the cardboard pole. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "25-45",
+      "time": "2-3 hours",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "SG90 9g micro servo",
+          "url": "https://www.amazon.com/s?k=SG90+micro+servo&tag=buildbin-20"
+        },
+        {
+          "name": "5mm red LEDs (diffused)",
+          "url": "https://www.amazon.com/s?k=5mm+red+diffused+LED&tag=buildbin-20"
+        },
+        {
+          "name": "Resistor assortment (around 100 ohm for the LEDs)",
+          "url": "https://www.amazon.com/s?k=resistor+assortment+kit&tag=buildbin-20"
+        },
+        {
+          "name": "Crocodile clip test leads",
+          "url": "https://www.amazon.com/s?k=alligator+clip+test+leads&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        },
+        {
+          "name": "Low-temp glue gun (adult use)",
+          "url": "https://www.amazon.com/s?k=low+temp+mini+glue+gun&tag=buildbin-20"
+        },
+        "Cardboard, tape and a drinking straw",
+        "A desk lamp",
+        "A toy train or car"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/railway-crossing",
+      "thumb": "assets/thumbs/169.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino reed switch door alarm (magnetic contact sensor)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "home-automation",
+        "sensors-weather"
+      ],
+      "description": "A reed switch is a tiny glass tube with two metal reeds inside that snap together when a magnet comes close, the same trick that lets a laptop know its lid is shut. Wire one leg to ground and the other to a digital pin, turn on the Uno's internal pull-up resistor, and the pin reads LOW whenever the magnet is near. Mount the switch on a door or drawer frame and the magnet on the moving part, and you have a contact sensor: light an LED while it's closed, then add a buzzer that sounds when the door opens. Bend the legs gently, because the glass breaks easily. From there you can count openings, add a delay before the alarm, or swap in a wired door/window contact for a cleaner install. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "12-20",
+      "time": "30 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "Reed switch with magnet (or magnetic door contact sensor)",
+          "url": "https://www.amazon.com/s?k=reed+switch+magnetic+door+sensor&tag=buildbin-20"
+        },
+        {
+          "name": "Active buzzer module",
+          "url": "https://www.amazon.com/s?k=active+buzzer+module+5V&tag=buildbin-20"
+        },
+        {
+          "name": "5mm LEDs with resistors",
+          "url": "https://www.amazon.com/s?k=5mm+LED+assortment+with+resistors&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/reed-switch-arduino-tutorial/",
+      "thumb": "assets/thumbs/170.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
