@@ -9309,6 +9309,114 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit cardboard guitar (light-sensor pitch, tilt tempo and a foil switch)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "audio"
+      ],
+      "description": "Turn a big piece of recycled cardboard into a playable guitar with a micro:bit mounted on the body. Kids cut and decorate the guitar shape, clip a pair of wired headphones to pin 0 and GND with crocodile clips, and code the buttons to play notes and show pictures on the LED screen. Then the fun part: the micro:bit's LED screen works as a light sensor, so covering it with your hand bends the pitch up and down, and the accelerometer turns tilting the guitar neck into a beat or tempo control. A strip of aluminum foil on the neck wired to pin 1 becomes a press switch you strum with your finger. Code is built in MakeCode blocks, no soldering needed. Ages 8+. Adult supervision required: an adult should do the cardboard cutting with scissors or a craft knife and keep headphone volume low. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-35",
+      "time": "2-3 hours",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit (with battery pack)",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "Crocodile clip test leads",
+          "url": "https://www.amazon.com/s?k=alligator+clip+test+leads&tag=buildbin-20"
+        },
+        {
+          "name": "Wired headphones with 3.5mm plug",
+          "url": "https://www.amazon.com/s?k=wired+headphones+3.5mm&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        },
+        {
+          "name": "Kids safety scissors (adult does heavy cardboard cuts)",
+          "url": "https://www.amazon.com/s?k=heavy+duty+scissors+cardboard&tag=buildbin-20"
+        },
+        "Large cardboard box, tape and markers",
+        "Aluminum foil"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/guitar",
+      "thumb": "assets/thumbs/171.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino ball tilt switch sensor (SW-520D) with debounced LED",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "robotics"
+      ],
+      "description": "A ball tilt switch is a little metal can with a ball inside: stand it upright and the ball rests on two contacts and closes the circuit, tip it past about 5 to 10 degrees and the ball rolls away and opens it. That makes it a cheap 'poor man's accelerometer' for detecting when something is moved, knocked over or shaken. Wire one leg to a digital pin and the other to ground, enable the Uno's internal pull-up, and light an LED depending on which way the sensor is tilted. You will see the LED flicker as the ball bounces on the contacts, so the second step adds a simple 50 ms software debounce with millis(). Ideas from there: a tip-over alarm with a buzzer, a shake-to-wake gadget, or an orientation switch for a robot. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "10-18",
+      "time": "30 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "SW-520D ball tilt switch sensors (or tilt sensor module)",
+          "url": "https://www.amazon.com/s?k=SW-520D+tilt+switch+sensor&tag=buildbin-20"
+        },
+        {
+          "name": "5mm LEDs with resistors",
+          "url": "https://www.amazon.com/s?k=5mm+LED+assortment+with+resistors&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Digital multimeter (continuity test)",
+          "url": "https://www.amazon.com/s?k=digital+multimeter&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/ball-tilt-switch-sensor-arduino-tutorial/",
+      "thumb": "assets/thumbs/172.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }

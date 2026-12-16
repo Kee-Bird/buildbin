@@ -190,7 +190,14 @@ def render_page(index, project, boards, categories):
     alt = image_alt(project)
     full = " ".join((project.get("description") or "").split())
     board_names = ", ".join(esc(boards.get(b, b)) for b in project.get("boards") or [])
-    goal_names = ", ".join(esc(categories.get(c, c)) for c in project.get("categories") or [])
+    cats = project.get("categories") or []
+    goal_names = ", ".join(
+        f'<a href="../category/{esc(c)}.html">{esc(categories.get(c, c))}</a>'
+        if (ROOT / "category" / f"{c}.html").is_file()
+        else esc(categories.get(c, c))
+        for c in cats
+    )
+    crumb_cat = next((c for c in cats if (ROOT / "category" / f"{c}.html").is_file()), None)
     parts = "\n".join(part_html(part) for part in project.get("parts") or [])
     tools = project.get("tools") or []
     tools_html = ", ".join(tool_html(tool) for tool in tools)
@@ -207,9 +214,16 @@ def render_page(index, project, boards, categories):
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "BuildBin", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": title, "item": canonical},
         ],
     }
+    if crumb_cat:
+        ld["itemListElement"].append(
+            {"@type": "ListItem", "position": 2, "name": categories.get(crumb_cat, crumb_cat),
+             "item": f"{SITE}/category/{crumb_cat}.html"}
+        )
+    ld["itemListElement"].append(
+        {"@type": "ListItem", "position": len(ld["itemListElement"]) + 1, "name": title, "item": canonical}
+    )
     ld_json = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
     tools_block = f'<p class="small"><b>Tools:</b> {tools_html}</p>\n' if tools else ""
     learn = learn_html(project)
