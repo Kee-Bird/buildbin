@@ -9417,6 +9417,109 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Salute! math facts game (headband number cards)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "gaming"
+      ],
+      "description": "A fast party-style math game for three players built with two or three micro:bits. Players 1 and 2 each wear a micro:bit on a simple headband, facing each other, so they can see the other player's number but not their own. When the third player calls \"Salute!\", both tip their heads and the micro:bits use the accelerometer to show a random number from 1 to 9. The caller announces the sum (or the product, for times tables) and the first player to work out the number on their own forehead wins the round. An optional third micro:bit keeps score with buttons A and B and shows the winner on A+B. Code is a few MakeCode blocks, there is no wiring or soldering, and kids can tune the number range for their grade. Ages 7+. Adult supervision required: an adult should help with scissors and stapling when making the paper or elastic headbands. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "35-60",
+      "time": "1 hour",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kits (2 or 3, with battery packs)",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        },
+        {
+          "name": "Elastic headbands or wide elastic band",
+          "url": "https://www.amazon.com/s?k=wide+elastic+band+sewing&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        },
+        {
+          "name": "Kids safety scissors",
+          "url": "https://www.amazon.com/s?k=kids+safety+scissors&tag=buildbin-20"
+        },
+        "Card stock, stapler or tape",
+        "Paper and pencil for scores"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/salute",
+      "thumb": "assets/thumbs/173.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino BME280 temperature, humidity and pressure sensor (with altitude)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather"
+      ],
+      "description": "The Bosch BME280 is a tiny environmental sensor that measures temperature, relative humidity and barometric pressure, and because air pressure falls as you climb it can also estimate altitude. Common breakout modules include a 3.3V regulator and level shifting, so they connect straight to an Arduino Uno over I2C with just four wires: VCC to 5V, GND to GND, SDA to A4 and SCL to A5. Install the Adafruit BME280 library, check the I2C address (usually 0x76, or 0x77 via a solder jumper) and print readings to the Serial Monitor every second. For a more accurate altitude, enter your local sea-level pressure from a weather report. Next steps: add an I2C OLED or LCD to make a desk weather station, or log the pressure trend to forecast changing weather. Tip: some cheap listings ship a BMP280, which has no humidity sensor, so check the chip ID if humidity reads zero. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "12-22",
+      "time": "30-45 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "BME280 temperature humidity pressure sensor module (I2C)",
+          "url": "https://www.amazon.com/s?k=BME280+sensor+module+I2C&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=jumper+wires+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "0.96-inch I2C OLED display (optional)",
+          "url": "https://www.amazon.com/s?k=0.96+inch+I2C+OLED+SSD1306&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Soldering iron kit (if the header pins come loose)",
+          "url": "https://www.amazon.com/s?k=soldering+iron+kit&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/bme280-arduino-tutorial/",
+      "thumb": "assets/thumbs/174.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
