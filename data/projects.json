@@ -9520,6 +9520,109 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Inchworm cardboard robot (servo-powered crawler)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "robotics"
+      ],
+      "description": "A crawling cardboard inchworm powered by a single micro:bit and a 9g SG90 micro servo. Fold a strip of recycled cardboard into an arched body with small front and back teeth that grip the table, mount the servo near the crease, and link the servo horn to the front half with a bent paper clip so each sweep pulls the body up and scoots it forward. Three alligator clip leads connect the servo to 3V, GND and pin 0 on the micro:bit edge connector, and a short MakeCode program alternates the servo between 0 and 180 degrees whenever you press button A. Add googly eyes or markers to decorate it, and experiment with the cardboard teeth angle to make it crawl faster. Ages 8+. Adult supervision required: an adult should handle cardboard-cutting scissors and any hot glue gun (tape can be used instead of hot glue). Low-voltage battery power only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "25-35",
+      "time": "1.5 hours",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go kit (with battery pack)",
+          "url": "https://www.amazon.com/s?k=BBC+micro%3Abit+V2+Go+kit&tag=buildbin-20"
+        },
+        {
+          "name": "SG90 9g micro servo motor",
+          "url": "https://www.amazon.com/s?k=SG90+9g+micro+servo+motor&tag=buildbin-20"
+        },
+        {
+          "name": "Alligator clip test leads (with jumper pins)",
+          "url": "https://www.amazon.com/s?k=alligator+clip+to+jumper+wire&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries",
+          "url": "https://www.amazon.com/s?k=AAA+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer or tablet with MakeCode",
+        {
+          "name": "Micro USB data cable",
+          "url": "https://www.amazon.com/s?k=micro+USB+data+cable&tag=buildbin-20"
+        },
+        {
+          "name": "Cardboard cutting scissors",
+          "url": "https://www.amazon.com/s?k=heavy+duty+craft+scissors&tag=buildbin-20"
+        },
+        {
+          "name": "Hot glue gun or masking tape",
+          "url": "https://www.amazon.com/s?k=mini+hot+glue+gun+sticks&tag=buildbin-20"
+        },
+        "Recycled cardboard and a paper clip"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/inchworm",
+      "thumb": "assets/thumbs/175.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino TCS3200 color sensor (RGB color detector)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "robotics"
+      ],
+      "description": "Build a color detector using an Arduino Uno and a TCS230/TCS3200 color sensor module. The sensor chip holds an 8x8 photodiode array with red, green, blue and clear filters surrounded by four white LEDs that light up the target surface so ambient room light has less effect. Wire VCC to 5V, GND to GND, S0-S3 to digital pins 4-7, and OUT to pin 8, then read the square-wave pulse width for each color filter with pulseIn(). First run a quick calibration sketch on white and dark surfaces to find your minimum and maximum pulse widths, then map those values to 0-255 RGB readings in the Serial Monitor. Great starting point for a candy sorter, color-matching lamp, or line-and-zone robot. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "12-22",
+      "time": "45 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "TCS230 / TCS3200 RGB color sensor module",
+          "url": "https://www.amazon.com/s?k=TCS3200+color+sensor+module&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires (male-to-female)",
+          "url": "https://www.amazon.com/s?k=male+to+female+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Last Minute Engineers",
+      "reference_url": "https://lastminuteengineers.com/tcs230-tcs3200-color-sensor-arduino-tutorial/",
+      "thumb": "assets/thumbs/176.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
