@@ -9819,6 +9819,104 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit digital spirit level (accelerometer bubble level)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "sensors-weather"
+      ],
+      "description": "Turn a BBC micro:bit into a pocket digital spirit level to check whether a table, shelf or picture frame is flat. In Microsoft MakeCode, read the built-in accelerometer's X and Y values in a forever loop, show a happy face when both tilts are within a small threshold, and display a tilted or sad icon whenever the board leans too far. No wiring or soldering required—just upload over USB and power it from the AAA battery pack. Adult supervision recommended for younger kids when inserting batteries or handling the USB cable. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "20-30 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go bundle (board, USB cable and AAA battery holder)",
+          "url": "https://www.amazon.com/s?k=BBC+microbit+V2+Go+starter+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries (2-pack)",
+          "url": "https://www.amazon.com/s?k=AAA+alkaline+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer, tablet or phone with the MakeCode editor",
+        "Flat table or shelf to test"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/level",
+      "thumb": "assets/thumbs/181.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino temperature data logger with microSD card and RTC",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather"
+      ],
+      "description": "Log time-stamped room or greenhouse temperatures onto a microSD card using an Arduino Uno, a DHT11 sensor, a DS1307 or DS3231 real-time clock (RTC) module and an SPI microSD card reader. Every few minutes the sketch reads the date, time and temperature and appends a comma-separated line to a text file on the FAT32-formatted microSD card so you can open and chart the readings in a spreadsheet later. Low-voltage DC only; note that RTC modules hold a small coin-cell backup battery—keep coin cells away from small children. Costs are approximate.",
+      "difficulty": "Intermediate",
+      "est_cost_usd": "25-40",
+      "time": "1-2 hrs",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "MicroSD card module (SPI)",
+          "url": "https://www.amazon.com/s?k=Arduino+microSD+card+module+SPI&tag=buildbin-20"
+        },
+        {
+          "name": "MicroSD card (16GB or 32GB, FAT32)",
+          "url": "https://www.amazon.com/s?k=microSD+card+16GB+32GB&tag=buildbin-20"
+        },
+        {
+          "name": "DHT11 temperature and humidity sensor module",
+          "url": "https://www.amazon.com/s?k=DHT11+temperature+humidity+sensor+module&tag=buildbin-20"
+        },
+        {
+          "name": "DS1307 or DS3231 real-time clock (RTC) module",
+          "url": "https://www.amazon.com/s?k=DS3231+DS1307+RTC+module+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=breadboard+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "USB microSD card reader",
+          "url": "https://www.amazon.com/s?k=USB+microSD+card+reader&tag=buildbin-20"
+        }
+      ],
+      "reference": "Random Nerd Tutorials",
+      "reference_url": "https://randomnerdtutorials.com/arduino-temperature-data-logger-with-sd-card-module/",
+      "thumb": "assets/thumbs/182.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
