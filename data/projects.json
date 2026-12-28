@@ -9917,6 +9917,100 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit stopwatch (button-controlled timer)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "gaming"
+      ],
+      "description": "Turn a BBC micro:bit into a simple stopwatch for timing races, experiments or kitchen challenges. In Microsoft MakeCode, store the board's running time in a variable when button A is pressed to mark the start, then when button B is pressed work out how many milliseconds have passed since then and show the elapsed seconds on the LED display using integer division by 1000. Press B again and again to read lap-style split times. As an extension, show tenths of a second, add a reset on pressing A and B together, or scroll the time as minutes and seconds. No wiring or soldering required. Adult supervision recommended for younger kids when inserting batteries or handling the USB cable. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "20-30 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go bundle (board, USB cable and AAA battery holder)",
+          "url": "https://www.amazon.com/s?k=BBC+microbit+V2+Go+starter+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries (2-pack)",
+          "url": "https://www.amazon.com/s?k=AAA+alkaline+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer, tablet or phone with the MakeCode editor"
+      ],
+      "reference": "MakeCode for micro:bit",
+      "reference_url": "https://makecode.microbit.org/projects/stopwatch",
+      "thumb": "assets/thumbs/183.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino SW-420 vibration sensor (tap and knock detector)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "home-automation"
+      ],
+      "description": "Detect taps, knocks and shaking with an Arduino Uno and an SW-420 vibration sensor module. The module carries a small spring-contact vibration switch, a comparator and a trimmer potentiometer that sets how strong a vibration must be before the digital output changes. Connect the module's VCC to 5V, GND to GND and DO to an Arduino digital input, then read that pin in the sketch and light an LED or print a message to the Serial Monitor whenever a vibration is detected. Because one knock produces a quick burst of pulses, add a short quiet period in code so each knock is counted only once. Useful for knock-knock door alerts, shake alarms and simple impact detectors. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "15-25",
+      "time": "30-45 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "SW-420 vibration sensor module",
+          "url": "https://www.amazon.com/s?k=SW-420+vibration+sensor+module&tag=buildbin-20"
+        },
+        {
+          "name": "5mm LED",
+          "url": "https://www.amazon.com/s?k=5mm+LED+assorted+colors&tag=buildbin-20"
+        },
+        {
+          "name": "220 ohm resistors",
+          "url": "https://www.amazon.com/s?k=220+ohm+resistors&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=breadboard+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        },
+        {
+          "name": "Small flat screwdriver (for the sensitivity trimmer)",
+          "url": "https://www.amazon.com/s?k=small+flat+precision+screwdriver+set&tag=buildbin-20"
+        }
+      ],
+      "reference": "ArduinoGetStarted",
+      "reference_url": "https://arduinogetstarted.com/tutorials/arduino-sw-420-vibration-sensor",
+      "thumb": "assets/thumbs/184.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
