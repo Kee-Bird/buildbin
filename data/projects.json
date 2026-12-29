@@ -10011,6 +10011,88 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit Teleporting Duck (send a duck between two boards by radio)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "gaming"
+      ],
+      "description": "Play a two-player game where a pixel duck jumps invisibly from one BBC micro:bit to another. Load the same program, written in MakeCode or MicroPython, onto two micro:bits and set both to the same radio group. Shaking a board makes its accelerometer trigger a short radio message and clears its screen; the board that receives the message shows the duck, and a second shake sends it back. Try it with different radio groups, walk farther apart to test the radio range, or send other animals. No wiring or soldering required. Adult supervision recommended for younger kids; hold the boards securely when shaking and get help inserting batteries or handling USB cables. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "40-60",
+      "time": "20-30 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go bundle (two boards, each with USB cable and AAA battery holder)",
+          "url": "https://www.amazon.com/s?k=BBC+microbit+V2+Go+starter+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries (4-pack)",
+          "url": "https://www.amazon.com/s?k=AAA+alkaline+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer, tablet or phone with the MakeCode or MicroPython editor"
+      ],
+      "reference": "microbit.org",
+      "reference_url": "https://microbit.org/projects/make-it-code-it/teleporting-duck/",
+      "thumb": "assets/thumbs/185.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino BH1750 ambient light sensor (lux meter)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "home-automation"
+      ],
+      "description": "Build a digital light meter with an Arduino Uno and a BH1750 ambient light sensor module. Unlike a simple photoresistor, this 16-bit sensor reports illuminance directly in lux over the I2C bus. Power the module from 5V and connect GND to GND, SDA to A4 and SCL to A5, leaving the address pin unconnected to use the default I2C address. Install the BH1750 library by Christopher Laws in the Arduino IDE and run its example sketch to print a reading to the Serial Monitor every second. Compare daylight by a window with indoor lamps, or use the readings to dim LEDs or an LCD backlight automatically. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "15-25",
+      "time": "20-30 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "BH1750 ambient light sensor module",
+          "url": "https://www.amazon.com/s?k=BH1750+ambient+light+sensor+module&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard (optional)",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=breadboard+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Random Nerd Tutorials",
+      "reference_url": "https://randomnerdtutorials.com/arduino-bh1750-ambient-light-sensor/",
+      "thumb": "assets/thumbs/186.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }

@@ -181,7 +181,32 @@ def learn_html(project):
     return esc(ref)
 
 
-def render_page(index, project, boards, categories):
+def related_html(index, project, projects):
+    cats = set(project.get("categories") or [])
+    boards = set(project.get("boards") or []) - {"none"}
+    n = len(projects)
+    ranked = []
+    for j, other in enumerate(projects):
+        if j == index:
+            continue
+        shared_cats = len(cats & set(other.get("categories") or []))
+        shared_boards = len(boards & set(other.get("boards") or []))
+        if not shared_cats and not shared_boards:
+            continue
+        score = 2 * shared_cats + 2 * bool(shared_boards)
+        # Rotate through the catalog to spread incoming links across projects.
+        ranked.append((-score, (j - index) % n, j))
+    ranked.sort()
+    if not ranked:
+        return ""
+    items = "\n".join(
+        f'<li><a href="{j}.html">{esc(projects[j].get("title", "Project"))}</a></li>'
+        for _, _, j in ranked[:4]
+    )
+    return '<h3>Related projects</h3>\n<ul>\n' + items + '\n</ul>\n'
+
+
+def render_page(index, project, boards, categories, projects=None):
     title = project.get("title") or f"Project {index}"
     page_title = f"{title} | BuildBin"
     description = meta_description(project)
@@ -276,7 +301,7 @@ def render_page(index, project, boards, categories):
 {parts}
 </ul>
 <p class="aff">Part and tool links are Amazon searches. As an Amazon Associate, BuildBin earns from qualifying purchases.</p>
-{tools_block}{learn_block}<p class="small"><b>Image:</b> {credit_html(project)}</p>
+{tools_block}{learn_block}{related_html(index, project, projects or [])}<p class="small"><b>Image:</b> {credit_html(project)}</p>
 </article>
 <p class="small">Costs are rough estimates in USD and change often. Check current prices before you buy. Parts links are Amazon affiliate links: as an Amazon Associate, BuildBin earns from qualifying purchases, at no extra cost to you.</p>
 </main>
@@ -321,7 +346,7 @@ def main():
             raise SystemExit(f"missing thumb for project {index} ({project.get('title')}): {thumb}")
         make_og(thumb, OG_DIR / f"{index}.jpg")
         (PAGES / f"{index}.html").write_text(
-            render_page(index, project, boards, categories), encoding="utf-8"
+            render_page(index, project, boards, categories, projects), encoding="utf-8"
         )
     remove_stale(PAGES, ".html", len(projects))
     remove_stale(OG_DIR, ".jpg", len(projects))
