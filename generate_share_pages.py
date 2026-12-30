@@ -333,6 +333,51 @@ def remove_stale(directory, suffix, count):
             path.unlink()
 
 
+def update_listing_pages(projects, categories):
+    """Put crawlable project links in listing HTML; app.js replaces them with interactive cards."""
+    pages = [(ROOT / "index.html", None, "")]
+    for cat in categories:
+        path = ROOT / "category" / f"{cat}.html"
+        if path.is_file():
+            pages.append((path, cat, "../"))
+    changed = []
+    pattern = re.compile(
+        r'<section id="results">(?:<!-- static-project-links -->.*?<!-- /static-project-links -->)?</section>',
+        re.S,
+    )
+    for path, cat, root in pages:
+        text = path.read_text(encoding="utf-8")
+        heading = f"{categories.get(cat, cat)}: browse projects" if cat else "Browse all projects"
+        items = "\n".join(
+            f'<li><a href="{root}p/{i}.html">{esc(project.get("title", "Project"))}</a></li>'
+            for i, project in reversed(list(enumerate(projects)))
+            if cat is None or cat in (project.get("categories") or [])
+        )
+        block = (
+            '<section id="results"><!-- static-project-links -->'
+            f'<div class="static-project-links"><h2>{esc(heading)}</h2><ul>\n{items}\n</ul></div>'
+            '<!-- /static-project-links --></section>'
+        )
+        new, count = pattern.subn(lambda _: block, text)
+        if count != 1:
+            raise SystemExit(f"Expected one results section in {path}, found {count}")
+        if new != text:
+            path.write_text(new, encoding="utf-8")
+            changed.append(path)
+    if changed:
+        sitemap = SITEMAP.read_text(encoding="utf-8")
+        today = date.today().isoformat()
+        for path in changed:
+            rel = path.relative_to(ROOT).as_posix()
+            url = SITE + "/" if rel == "index.html" else f"{SITE}/{rel}"
+            sitemap = re.sub(
+                r"(<url><loc>" + re.escape(url) + r"</loc><lastmod>)[^<]*(</lastmod></url>)",
+                lambda m: m.group(1) + today + m.group(2),
+                sitemap,
+            )
+        SITEMAP.write_text(sitemap, encoding="utf-8")
+
+
 def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     projects = data["projects"]
@@ -351,6 +396,7 @@ def main():
     remove_stale(PAGES, ".html", len(projects))
     remove_stale(OG_DIR, ".jpg", len(projects))
     update_sitemap(len(projects), date.today().isoformat())
+    update_listing_pages(projects, categories)
     print(f"Wrote {len(projects)} pages in p/ and {len(projects)} images in assets/og/ ({OG_W}x{OG_H}).")
     print(f"URL pattern: {SITE}/p/<N>.html")
     print(f"Example: {SITE}/p/46.html")

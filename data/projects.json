@@ -10093,6 +10093,88 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit pet (interactive virtual pet with faces and sounds)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "gaming"
+      ],
+      "description": "Code a small virtual pet that lives on a BBC micro:bit V2 and reacts with LED faces and sounds. Use a timer variable to track how long the pet has waited for attention: after 20 seconds it looks sad, after 30 it goes to sleep, and after 40 it reaches the end of its life. Touch the front logo or shake the board to cheer it up and restart the timer, or press reset to begin again. You can draw new expressions, change the timing, or add button controls for feeding. Write the program in MakeCode or MicroPython; no wiring or soldering is needed. Adult supervision recommended for younger kids, especially when adding batteries or connecting USB cables; hold the board securely when shaking it. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "20-30 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go bundle (board with USB cable and AAA battery holder)",
+          "url": "https://www.amazon.com/s?k=BBC+microbit+V2+Go+starter+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries (4-pack)",
+          "url": "https://www.amazon.com/s?k=AAA+alkaline+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer, tablet or phone with the MakeCode or MicroPython editor"
+      ],
+      "reference": "microbit.org",
+      "reference_url": "https://microbit.org/projects/make-it-code-it/microbit-pet/",
+      "thumb": "assets/thumbs/187.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino VL53L0X laser distance sensor (time-of-flight)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "robotics"
+      ],
+      "description": "Measure distances in millimeters with an Arduino Uno and a VL53L0X time-of-flight sensor. This compact sensor sends out infrared light and times how long the reflected light takes to return, making it useful for robot obstacle detection and proximity triggers. With an Adafruit VL53L0X breakout, connect Vin to 5V, GND to GND, SDA to A4 and SCL to A5; other breakout boards may have different power requirements, so check yours before wiring. Remove any protective film from the sensor, install the Adafruit VL53L0X library, and upload its example sketch. Open the Serial Monitor at 115200 baud and move your hand toward and away from the sensor to watch the readings change. Low-voltage DC only; avoid staring closely into the sensor while it is operating. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "25-50",
+      "time": "20-30 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "VL53L0X time-of-flight distance sensor breakout",
+          "url": "https://www.amazon.com/s?k=VL53L0X+time+of+flight+distance+sensor&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=breadboard+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Adafruit Learning System",
+      "reference_url": "https://learn.adafruit.com/adafruit-vl53l0x-micro-lidar-distance-sensor-breakout/arduino-code",
+      "thumb": "assets/thumbs/188.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
