@@ -10175,6 +10175,93 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit emotion badge (show how you feel with buttons A and B)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "wearables"
+      ],
+      "description": "Turn a BBC micro:bit into a wearable badge that tells everyone how you feel. Press button A to show a happy face on the LED display and button B to show a sad face. Then make it your own: try other built-in images such as asleep, confused or meh, draw your own emoticons, or make yes/no voting badges for class. Code it in MakeCode or Python, then hang the board from thread or a lanyard tied through the edge holes or attach it with tape; avoid safety pins, since metal can short or damage the board. No wiring or soldering is needed. Adult supervision recommended for younger kids, especially when fitting batteries or connecting USB cables; never wear the lanyard while running or climbing. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "15-20 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go bundle (board with USB cable and AAA battery holder)",
+          "url": "https://www.amazon.com/s?k=BBC+microbit+V2+Go+starter+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries (4-pack)",
+          "url": "https://www.amazon.com/s?k=AAA+alkaline+batteries&tag=buildbin-20"
+        },
+        {
+          "name": "Breakaway badge lanyard",
+          "url": "https://www.amazon.com/s?k=breakaway+badge+lanyard&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer, tablet or phone with the MakeCode or Python editor",
+        "Scissors and tape"
+      ],
+      "reference": "microbit.org",
+      "reference_url": "https://microbit.org/projects/make-it-code-it/emotion-badge/",
+      "thumb": "assets/thumbs/189.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino APDS9960 gesture sensor (swipe left, right, up and down)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "home-automation"
+      ],
+      "description": "Control things with a wave of your hand using an Arduino Uno and an APDS9960 proximity, light, color and gesture sensor. Wire the breakout over I2C: Vin to 5V (3-5V is fine on the Adafruit board), GND to GND, SDA to A4 and SCL to A5; check your breakout's voltage rating first if you use a different brand. Install the Adafruit APDS9960 library from the Library Manager, open its gesture_sensor example, and upload it. Open the Serial Monitor at 115200 baud, bring your hand close to the sensor to wake gesture mode, then swipe a few inches in front of it to see up, down, left and right arrows. Next, use the gestures to switch LEDs, scroll a menu or skip songs. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-45",
+      "time": "20-30 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "APDS9960 gesture, proximity and color sensor breakout",
+          "url": "https://www.amazon.com/s?k=APDS9960+gesture+sensor+breakout&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=breadboard+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Adafruit Learning System",
+      "reference_url": "https://learn.adafruit.com/adafruit-apds9960-breakout/arduino-wiring-and-test",
+      "thumb": "assets/thumbs/190.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
