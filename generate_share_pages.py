@@ -250,6 +250,25 @@ def render_page(index, project, boards, categories, projects=None):
         {"@type": "ListItem", "position": len(ld["itemListElement"]) + 1, "name": title, "item": canonical}
     )
     ld_json = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
+    project_ld = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": title,
+        "description": description,
+        "url": canonical,
+        "inLanguage": "en",
+        "isPartOf": {"@type": "WebSite", "name": "BuildBin", "url": SITE + "/"},
+        "primaryImageOfPage": {"@type": "ImageObject", "url": image, "width": OG_W, "height": OG_H},
+        "about": {
+            "@type": "CreativeWork",
+            "name": title,
+            "description": full,
+            "genre": "DIY maker project",
+            "keywords": [categories.get(c, c) for c in cats]
+            + [boards.get(b, b) for b in project.get("boards") or [] if b != "none"],
+        },
+    }
+    project_ld_json = json.dumps(project_ld, ensure_ascii=False).replace("<", chr(92) + "u003c")
     tools_block = f'<p class="small"><b>Tools:</b> {tools_html}</p>\n' if tools else ""
     learn = learn_html(project)
     learn_block = f'<p class="small"><b>Learn more:</b> {learn}</p>\n' if learn else ""
@@ -278,6 +297,7 @@ def render_page(index, project, boards, categories, projects=None):
 <meta name="twitter:image:alt" content="{esc(alt)}">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">{ld_json}</script>
+<script type="application/ld+json">{project_ld_json}</script>
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">

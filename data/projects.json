@@ -10262,6 +10262,92 @@
       "thumb_illustrated": true,
       "thumb_license": "Illustration by BuildBin",
       "thumb_license_url": ""
+    },
+    {
+      "title": "micro:bit jukebox (play different tunes with buttons A and B)",
+      "boards": [
+        "microbit"
+      ],
+      "categories": [
+        "kids",
+        "audio"
+      ],
+      "description": "Make a pocket music player with a BBC micro:bit V2. Program button A to play one built-in melody and button B to play another through the board's built-in speaker. Use MakeCode or Python, then download your program to the board over USB. Once it works, swap in other melodies and show a different picture or song name for each tune. No extra wiring or soldering is needed. Adult supervision recommended for younger kids, especially when fitting batteries or connecting USB cables; keep headphone volume low if you add optional headphones. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "20-30",
+      "time": "15-20 min",
+      "parts": [
+        {
+          "name": "BBC micro:bit V2 Go bundle (board with USB cable and AAA battery holder)",
+          "url": "https://www.amazon.com/s?k=BBC+microbit+V2+Go+starter+kit&tag=buildbin-20"
+        },
+        {
+          "name": "AAA batteries (4-pack)",
+          "url": "https://www.amazon.com/s?k=AAA+alkaline+batteries&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer, tablet or phone with the MakeCode or Python editor"
+      ],
+      "reference": "microbit.org",
+      "reference_url": "https://microbit.org/projects/make-it-code-it/jukebox/",
+      "thumb": "assets/thumbs/191.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
+    },
+    {
+      "title": "Arduino force-sensitive resistor (FSR pressure and squeeze detector)",
+      "boards": [
+        "uno"
+      ],
+      "categories": [
+        "sensors-weather",
+        "wearables"
+      ],
+      "description": "Detect presses and squeezes with an Arduino Uno and a force-sensitive resistor. Connect one FSR lead to 5V and the other to analog pin A0, then connect a 10k ohm pull-down resistor from A0 to GND to form a voltage divider. Pressing harder lowers the sensor's resistance and raises the voltage at A0. Upload the tutorial's simple testing sketch and open the Serial Monitor at 9600 baud to watch the readings change from no pressure to a light touch or a firm squeeze. Adjust the thresholds to your own sensor, then use the input to trigger an LED or a sound. An FSR is meant for sensing relative pressure, not for measuring exact weights. Choose a sensor with attached leads for a breadboard-friendly build. Low-voltage DC only. Costs are approximate.",
+      "difficulty": "Beginner",
+      "est_cost_usd": "25-45",
+      "time": "20-30 min",
+      "parts": [
+        {
+          "name": "Arduino Uno R3 board",
+          "url": "https://www.amazon.com/s?k=Arduino+Uno+R3+board&tag=buildbin-20"
+        },
+        {
+          "name": "Force-sensitive resistor FSR (with leads)",
+          "url": "https://www.amazon.com/s?k=force+sensitive+resistor+FSR+with+leads&tag=buildbin-20"
+        },
+        {
+          "name": "10k ohm resistors",
+          "url": "https://www.amazon.com/s?k=10k+ohm+resistors&tag=buildbin-20"
+        },
+        {
+          "name": "Half-size breadboard",
+          "url": "https://www.amazon.com/s?k=half+size+breadboard&tag=buildbin-20"
+        },
+        {
+          "name": "Jumper wires",
+          "url": "https://www.amazon.com/s?k=breadboard+jumper+wires&tag=buildbin-20"
+        }
+      ],
+      "tools": [
+        "Computer with Arduino IDE",
+        {
+          "name": "USB-A to USB-B cable",
+          "url": "https://www.amazon.com/s?k=USB+A+to+USB+B+cable+Arduino&tag=buildbin-20"
+        }
+      ],
+      "reference": "Adafruit Learning System",
+      "reference_url": "https://learn.adafruit.com/force-sensitive-resistor-fsr/using-an-fsr",
+      "thumb": "assets/thumbs/192.webp",
+      "thumb_author": "BuildBin",
+      "thumb_credit": "",
+      "thumb_illustrated": true,
+      "thumb_license": "Illustration by BuildBin",
+      "thumb_license_url": ""
     }
   ]
 }
